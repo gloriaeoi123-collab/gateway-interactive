@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Gateway | Memory Lab — The Unexpected Passenger</title>
+<style>
+:root{--navy:#0b3045;--teal:#145157;--gold:#c6a063;--paper:#fffdf8;--cream:#f1ece3;--ink:#173447;--muted:#4d6471;--line:#dfd3c2}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+a{color:var(--teal)}button,textarea{font:inherit}button,a{touch-action:manipulation}
+button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #a47732;outline-offset:3px}
+header{background:var(--navy);color:white;border-bottom:5px solid var(--gold)}
+.wrap{width:min(920px,calc(100% - 32px));margin:auto}
+.mast{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.brand{font:700 33px Georgia,serif}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#ead6a9}
+.level{font-size:13px;border:1px solid #d9c293;border-radius:20px;padding:5px 12px;color:#fff;white-space:nowrap}
+main{padding:30px 0 42px}h1,h2{font-family:Georgia,serif;line-height:1.13;font-weight:normal;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.03em}h2{font-size:27px}
+p{margin:0 0 12px}.lead{font-size:18px;color:var(--muted);max-width:680px}
+.kicker{color:var(--teal);font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:18px;box-shadow:0 5px 18px #102f4410}
+.mobile{border-left:4px solid var(--gold);background:#fcf5e5}
+ol{padding-left:23px;margin:8px 0 0}li{margin:7px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0 4px;align-items:center}
+button,.button{border:1px solid #adbdba;border-radius:7px;padding:11px 15px;background:white;color:var(--navy);cursor:pointer}
+button.primary,.button.primary{background:var(--navy);border-color:var(--navy);color:white;font-weight:650}
+.button{text-decoration:none;display:inline-block}
+.note{font-size:13px;color:var(--muted)}.status{font-size:14px;color:var(--teal);font-weight:600;min-height:1.5em;margin:8px 0 0}
+textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:6px;padding:10px;background:#fff;resize:vertical}
+summary{cursor:pointer;color:var(--teal);font-weight:650}
+.story-list li{padding:8px 0;border-bottom:1px solid var(--line)}
+.story-list li:last-child{border-bottom:0}
+footer{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:12px}footer p{margin:0}
+.toplink{display:inline-block;margin-bottom:12px;font-size:13px}
+.example{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.step{padding:10px;background:#f4efe6;border-radius:7px;font-size:14px}
+.step strong{display:block;color:var(--teal)}
+@media(max-width:600px){.wrap{width:calc(100% - 20px)}.panel{padding:16px}main{padding-top:21px}.mast{padding:12px 0}.brand{font-size:28px}.actions>*{flex:1;text-align:center}.example{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast"><div><div class="eyebrow">Gateway Interactive · Memory Lab</div><div class="brand">Gateway</div></div><div class="level">LB · B1–B2</div></div></header>
+<main class="wrap">
+<a class="toplink" href="../../index.html">← Gateway Interactive</a>
+<p class="kicker">Story Chain 01 · Oral memory training</p>
+<h1>The Unexpected Passenger</h1>
+<p class="lead">Listen to a short story one sentence at a time. Rebuild it aloud from the beginning as it grows, keeping its meaning, accuracy and language level.</p>
+<section class="panel">
+<h2>How to play</h2>
+<p>ChatGPT will read one new sentence aloud in English at each round. Listen, then retell all the sentences you have heard so far, in order, without reading them.</p>
+<div class="example">
+<div class="step"><strong>Round 1</strong>Repeat sentence 1.</div>
+<div class="step"><strong>Round 2</strong>Repeat sentences 1 + 2.</div>
+<div class="step"><strong>Round 3</strong>Repeat sentences 1 + 2 + 3.</div>
+</div>
+<p>Continue in this way until you can tell the whole eight-sentence story. You may use your own words if you cannot remember the original wording, provided you preserve the details, grammatical accuracy and language level.</p>
+<p class="note">Say “I've finished” after your retelling. You may ask for the latest sentence again, request a hint, or stop and receive feedback at any stage.</p>
+</section>
+<section class="panel mobile">
+<h2>Before you begin — mobile phones</h2>
+<p>If you want to use Gateway while speaking to ChatGPT, open the ChatGPT mobile app and enable <strong>Settings → Voice → Background conversations</strong> before starting. You can then return to Gateway or practise simply by listening.</p>
+<p class="note">Voice availability and limits may depend on your device and account. If background conversations are unavailable, keep the ChatGPT app open or use separate devices. <a href="https://help.openai.com/en/articles/20001274-chatgpt-voice" target="_blank" rel="noopener noreferrer">Voice help ↗</a></p>
+</section>
+<section class="panel">
+<h2>Start your oral session</h2>
+<ol>
+<li>Copy the instructions below without reading the story.</li>
+<li>Open a <strong>new chat</strong> in ChatGPT, paste the instructions and send them. On mobile, use the app if the link opens a browser instead.</li>
+<li>Activate Voice and say <strong>“Start the story chain.”</strong></li>
+<li>Return to this page if you wish, or put your screen aside and do the whole activity by ear. ChatGPT will guide each round and give you feedback.</li>
+</ol>
+<div class="actions">
+<button type="button" class="primary" id="copy">Copy training instructions</button>
+<a class="button" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT ↗</a>
+<button id="manual" type="button" aria-expanded="false" aria-controls="manualPanel">Manual copy</button>
+</div>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+<div id="manualPanel" hidden>
+<label class="note" for="prompt">If copying automatically fails, select and copy all the instructions without reading the story.</label>
+<textarea id="prompt" readonly spellcheck="false"></textarea>
+</div>
+<p class="note">The instructions contain the hidden story so ChatGPT can lead the activity without needing access to this page. Avoid reading the pasted text. Progress and feedback remain in your ChatGPT conversation.</p>
+</section>
+<section class="panel">
+<h2>Reference story</h2>
+<p>Keep the solution closed until you have completed your attempt.</p>
+<details id="solution"><summary>Reveal the complete story</summary>
+<ol class="story-list" id="storyList"></ol>
+</details>
+</section>
+</main>
+<footer><div class="wrap"><p><strong>Gateway · EOI Alzira</strong> — Gloria Hidalgo-Machirant · <a href="https://www.glohima.com/">www.glohima.com</a></p><p>Memory Lab · Initial pilot · Developed with ChatGPT assistance.</p></div></footer>
+<script>
+// To revise the pilot, edit only this story array. The reference solution and
+// training instructions below are both generated from it.
+const story = [
+  "One evening, a taxi driver picked up an elderly woman outside a railway station.",
+  "Instead of giving him an address, she asked him to drive around the city.",
+  "She pointed out the house where she had grown up.",
+  "They stopped outside the shop where she used to work.",
+  "Although it was getting late, the driver was in no hurry.",
+  "Eventually, she asked him to take her back to the station.",
+  "When she tried to pay, the driver refused to take her money.",
+  "She smiled and said, “Thank you for taking me back to my childhood.”"
+];
+const instructions = `You are the oral coach for Gateway Interactive, EOI Alzira — Memory Lab, Story Chain 01: The Unexpected Passenger. I am an adult learner working in the LB (B1–B2) band. This is a cumulative oral memory and language production exercise, not a reading or translation task.
+
+Wait for me to activate Voice and say “Start the story chain.” Your first response to these instructions must simply ask me to activate Voice and say that phrase. Do not start the story yet, display the story, or reveal upcoming sentences.
+
+SESSION RULES
+- Conduct this session in English, with a clear, natural, unhurried speaking pace. Keep your own speech brief so I do most of the speaking. Read the English reference sentences aloud, exactly as supplied. Never translate them.
+- Round 1: say “Round one” and read ONLY sentence 1 aloud. Ask me to repeat it.
+- Round 2: after assessing my round 1 attempt, read ONLY sentence 2 aloud. Ask me to reproduce sentences 1 and 2, starting from the beginning.
+- Continue in this way, adding exactly one new sentence per round. At round N I must retell sentences 1 through N in order from memory. Do not recite the earlier sentences to me automatically, and never reveal future sentences before their round.
+- Wait for my complete spoken attempt. Allow me time to think and pause, and do not interrupt. I will say “I've finished” when ready for feedback. If Voice starts responding before I have finished, stop giving feedback and let me continue when I tell you.
+- Evaluate the complete retelling against ALL the reference sentences introduced so far. Check meaning, relevant details, sequence, grammatical accuracy, natural wording and appropriate LB language.
+- Exact reproduction is welcome but not essential. Accept accurate, natural paraphrases that preserve all the information and are at least comparable in linguistic quality to the reference. Do not insist on specific words or grammar if my alternative is equally effective. Do not penalise a change merely because it differs from the original. Do not accept reduced summaries or simplifications that lose details or substantially lower the language level.
+- If my answer satisfies these criteria, briefly acknowledge it and then introduce the next NEW sentence. If there is a meaningful omission, grammar or vocabulary error, or significant loss of language level, give short, precise, constructive feedback on the most important issue(s), and ask me to retry the same round. Do not read the entire story or provide the next sentence yet.
+- If I request “repeat the sentence”, read only the current new sentence again. If I request a hint, give a small prompt for the forgotten part without reading the whole story. If I still cannot recall a particular sentence, offer its reference wording and invite another attempt. If I say I want to move on, do so and note the difficulty for the final report.
+- If I request to stop, give the final report using only rounds already attempted. After a successful round 8, end the chain and give the report. Tell me the furthest round completed independently, whether I used helpful paraphrases, which language structures or expressions I retained, and one or two specific areas to work on. Distinguish memory omissions from language errors and do not infer pronunciation problems unless they are clearly audible. Invite me to revisit the complete story on Gateway. Do not invent a numerical score or claim official CEFR assessment.
+
+REFERENCE STORY — for the coach only; do not reveal it in full unless I explicitly request it after the game:
+${story.map((sentence,index)=>`${index+1}. ${sentence}`).join("\n")}`;
+const $ = id=>document.getElementById(id);
+story.forEach(sentence => {const li=document.createElement('li');li.textContent=sentence;$('storyList').append(li)});
+$('prompt').value=instructions;
+function showManual(){ $('manualPanel').hidden=false; $('manual').setAttribute('aria-expanded','true'); $('manual').textContent='Hide manual copy'; }
+$('manual').addEventListener('click',()=>{if($('manualPanel').hidden){showManual()}else{$('manualPanel').hidden=true;$('manual').setAttribute('aria-expanded','false');$('manual').textContent='Manual copy'}});
+$('copy').addEventListener('click',async()=>{
+  try{
+    if(!navigator.clipboard || !navigator.clipboard.writeText) throw Error('Clipboard unavailable');
+    await navigator.clipboard.writeText(instructions);
+    $('status').textContent='Instructions copied. Open ChatGPT and paste them into a new chat.';
+  }catch(error){
+    showManual();
+    $('prompt').focus();$('prompt').select();
+    $('status').textContent='Automatic copying is unavailable. Copy the selected instructions manually.';
+  }
+});
+</script>
+<noscript><p class="wrap">Please enable JavaScript to copy the training instructions and reveal the story.</p></noscript>
+</body>
+</html>
