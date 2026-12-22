@@ -21,7 +21,7 @@
 <details id="manual"><summary>View or manually copy the prompt</summary><textarea id="prompt" readonly aria-label="Tutor prompt"></textarea></details>
 <p class="note">ChatGPT cannot see this external page. You control the stages. If Voice mode is unavailable, you may type your answers instead.</p></details>
 <p><a class="pdf" href="Gateway_LB_B2_Christmas_Keep_Change_Scrap.pdf" download>↓ Download PDF worksheet</a> <button id="reset" class="quiet">Reset activity</button></p>
-</main><footer><div class="wrap">Created and developed by Gloria Hidalgo-Machirant (EOI Alzira)<br>With the assistance of ChatGPT</div></footer>
+</main><footer><div class="wrap">Created and developed by Gloria Hidalgo-Machirant (EOI Alzira)<br>with the assistance of ChatGPT</div></footer>
 <script>
 'use strict';
 const data=[["KEEP", "Which Christmas tradition would you preserve, and why?", "Explain what makes it worth keeping."], ["CHANGE", "Which Christmas tradition would you change, and how?", "Describe the change you would introduce and explain why."], ["SCRAP", "Which Christmas tradition would you get rid of, and why?", "Explain what would be gained by doing away with it."], ["AGREE", "Can you agree on one change that would make Christmas better?", "Compare your suggestions. Ask for reasons, respond to objections and reach a joint decision, if possible."]], ideas=["Christmas decorations", "Festive meals", "Exchanging presents", "Family gatherings", "Christmas markets", "New Year celebrations", "Christmas shopping", "Festive advertising"], colors=['#22624e','#a06d35','#963c3b','#142c40'], $=id=>document.getElementById(id);let index=0, selected=[null,null,null],project=false;

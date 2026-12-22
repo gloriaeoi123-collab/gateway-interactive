@@ -99,7 +99,7 @@ footer{max-width:1120px;margin:0 auto;padding:0 20px 20px;color:#71818f;font-siz
  </div>
 </section>
 </main>
-<footer class="screen-only">Gateway · EOI Alzira · The Challenge · Works offline. For remote pairs, talk on a call while keeping separate screens.</footer>
+<footer class="screen-only">Gateway · EOI Alzira · The Challenge · Works offline. For remote pairs, talk on a call while keeping separate screens.<div class="gateway-utility" style="box-sizing:border-box;display:block;flex:0 0 100%;grid-column:1/-1;width:100%;text-align:center;font-size:.8rem;line-height:1.5;margin:8px 0 0;padding:6px 4px;overflow-wrap:anywhere"><strong>Gloria Hidalgo-Machirant (EOI Alzira)</strong> · with the assistance of ChatGPT · <a href="../index.html#games" style="color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:normal">← Gateway Interactive</a></div></footer>
 <div class="print-only" id="printPages"></div>
 <script>
 'use strict';
@@ -147,7 +147,7 @@ function generatePrint(){const container=el('printPages');container.innerHTML=''
  if(pRole!=='KEY'){
  const lists=document.createElement('div');lists.className='print-lists';for(const kind of ['given','missing']){const side=document.createElement('div');const h=document.createElement('h3');h.textContent=kind==='given'?'Explain these words':'Find these words';side.append(h);entries.filter(e=>(e.owner===pRole)===(kind==='given')).forEach(e=>{const line=document.createElement('p');line.innerHTML=`<strong>${e.number} ${e.dir}</strong> · <span class="${kind==='given'?'answer':''}">${kind==='given'?e.word:e.word.length+' letters'}</span>`;side.append(line)});lists.append(side);}page.append(lists);
  }else{const lists=document.createElement('div');lists.className='print-lists';for(const dir of ['across','down']){const side=document.createElement('div');const h=document.createElement('h3');h.textContent=dir;side.append(h);entries.filter(e=>e.dir===dir).forEach(e=>{const line=document.createElement('p');line.innerHTML=`<strong>${e.number}</strong> · ${e.word}`;side.append(line);});lists.append(side);}page.append(lists);}
- const footer=document.createElement('div');footer.className='print-footer';footer.innerHTML='<span>EOI Alzira · Oral information-gap activity</span><span>The Missing Words</span>';page.append(footer);container.append(page);
+ const footer=document.createElement('div');footer.className='print-footer';footer.innerHTML='<span>Gloria Hidalgo-Machirant (EOI Alzira) · with the assistance of ChatGPT</span><span>The Missing Words</span>';page.append(footer);container.append(page);
  }}
 el('chooseA').onclick=()=>setRole('A');el('chooseB').onclick=()=>setRole('B');el('switchRole').onclick=()=>{el('game').hidden=true;el('choose').hidden=false;role=null;window.scrollTo(0,0)};
 el('choosePrint').onclick=()=>printSheets('BOTH');el('printMine').onclick=()=>printSheets(role||'BOTH');document.querySelectorAll('[data-print]').forEach(b=>b.onclick=()=>printSheets(b.dataset.print));
