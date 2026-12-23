@@ -558,11 +558,19 @@ function renderListening(){
  map.append(diagram,link('listening','shortcut','Listening Activities — practise complete listening tasks →'));
 
 }
+const bandRanges={LB:'B1–B2',MB:'B2–C1',HB:'C1–C2'};
+function levelCaption(x){
+ const range=bandRanges[x.band],specific=x.label||'';
+ if(!range)return [x.band,specific].filter(Boolean).join(' · ')||'Level not specified';
+ const normalized=s=>s.replace(/[–—-]/g,'').replace(/\s+/g,'').toUpperCase();
+ const band=x.band+' ('+range+')';
+ return specific&&normalized(specific)!==normalized(range)?band+' · '+specific:band;
+}
 function renderActivityCards(list,includePath=false){
  const grid=el('div','grid');
  for(const x of list){
   const a=el('a','tile');a.href=x.path.split('/').map(encodeURIComponent).join('/');
-  let level=[x.band,x.label].filter(Boolean).join(' · ');
+  const level=levelCaption(x);
   const meta=el('span','tile-meta'),l=el('span','',level||'Level not specified'),arrow=el('span','','↗');arrow.setAttribute('aria-hidden','true');meta.append(l,arrow);
   a.append(meta,el('span','tile-title',x.title));
   if(includePath)a.append(el('small','activity-path',trail(x.category).slice(1).map(titleOf).join(' › ')));
